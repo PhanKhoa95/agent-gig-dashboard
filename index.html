@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgentGig.ai - Hệ Thống AI Agent Săn Việc Tự Động</title>
+    <meta name="description" content="Trực quan hóa và quản lý các AI Agent tự động tìm kiếm, chào thầu và hoàn thành công việc freelance trên toàn cầu.">
+    <link rel="icon" href="data:,">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Emergency Kill Switch Mask Overlay -->
+    <div id="emergency-mask" class="emergency-mask">
+        <div class="emergency-box glass-panel animate-scale">
+            <div class="emergency-icon animate-pulse">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <h2>HỆ THỐNG ĐÃ KÍCH HOẠT KHÓA KHẨN CẤP</h2>
+            <p>Toàn bộ cổng kết nối nền tảng đã bị ngắt. Các AI Agent đã được tạm dừng hoạt động và chuyển về trạng thái nghỉ ngơi để bảo vệ an toàn tài khoản.</p>
+            <div class="emergency-actions-box">
+                <button type="button" class="btn-emergency-release" id="btn-emergency-release">
+                    <i class="fa-solid fa-key"></i> Giải Phóng Khóa Khẩn Cấp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Glow Effects -->
+    <div class="glow-bg glow-purple"></div>
+    <div class="glow-bg glow-cyan"></div>
+
+    <div class="app-container">
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-robot"></i>
+                    <div class="logo-pulse"></div>
+                </div>
+                <div class="logo-text">
+                    <div class="logo-title-row">
+                        <h1>Agent<span>Gig</span></h1>
+                        <span class="sim-badge" title="Ứng dụng đang chạy trong môi trường giả lập. Không có giao dịch hoặc hành động thầu thực tế."><i class="fa-solid fa-flask"></i> SIMULATION</span>
+                    </div>
+                    <span class="logo-tag">Autonomous Freelance Network</span>
+                </div>
+            </div>
+
+            <div class="header-controls">
+                <!-- Emergency Kill Switch -->
+                <button type="button" class="btn-kill-switch" id="btn-kill-switch" title="KHÓA KHẨN CẤP: Dừng toàn bộ hoạt động thầu và ngắt kết nối nền tảng ngay lập tức!">
+                    <i class="fa-solid fa-skull-crossbones animate-pulse"></i> KILL SWITCH
+                </button>
+
+                <!-- Autopilot Control Switch -->
+                <div class="autopilot-panel">
+                    <span class="autopilot-label">
+                        <i class="fa-solid fa-bolt"></i> CHẾ ĐỘ AUTOPILOT
+                    </span>
+                    <label class="switch-toggle" id="btn-toggle-autopilot" title="Bật để kích hoạt các Agent tự động quét job và thầu trực tuyến">
+                        <input type="checkbox" id="autopilot-checkbox" checked>
+                        <span class="slider-round"></span>
+                    </label>
+                </div>
+
+                <!-- User Role Selection Dropdown -->
+                <div class="role-selector-panel">
+                    <span class="role-selector-label">
+                        <i class="fa-solid fa-user-shield"></i> PHÂN QUYỀN
+                    </span>
+                    <select id="user-role-select" class="role-select-dropdown" title="Chuyển đổi vai trò người dùng để kiểm thử phân quyền vận hành">
+                        <option value="owner">Chủ sở hữu (Owner)</option>
+                        <option value="operator" selected>Vận hành (Operator)</option>
+                        <option value="reviewer">Kiểm duyệt (Reviewer)</option>
+                        <option value="readonly">Chỉ đọc (Read-Only)</option>
+                    </select>
+                </div>
+
+                <!-- Global Stats Quick Widget (Simulated vs Verified Gate) -->
+                <div class="global-counter" style="display: flex; gap: 20px; align-items: center;">
+                    <div class="counter-item">
+                        <span class="counter-label" style="opacity: 0.6;"><i class="fa-solid fa-flask" style="color: #6366f1;"></i> Thu nhập mô phỏng</span>
+                        <span class="counter-value simulated" id="global-simulated-earnings" style="font-size: 1.6rem; color: #a5b4fc;">$0.00</span>
+                    </div>
+                    <div class="counter-item" style="border-left: 1px solid rgba(255,255,255,0.1); padding-left: 20px;">
+                        <span class="counter-label" style="opacity: 0.8;"><i class="fa-solid fa-shield-halved" style="color: #10b981;"></i> Doanh thu thực tế</span>
+                        <span class="counter-value verified" id="global-verified-revenue" style="font-size: 1.6rem; color: #10b981; text-shadow: 0 0 10px rgba(16,185,129,0.3); font-weight: 700;">$0.00</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD GRID -->
+        <main class="dashboard-grid">
+            
+            <!-- LEFT COLUMN: STATS, CHART & DEPLOYER -->
+            <section class="grid-column col-left">
+                <!-- Quick Metric Cards -->
+                <div class="metrics-row">
+                    <div class="metric-card glass-panel" id="card-jobs-won">
+                        <div class="metric-icon bg-emerald-glow">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <div class="metric-data">
+                            <span class="metric-title">Hợp đồng thắng</span>
+                            <h3 class="metric-number" id="txt-jobs-won">0</h3>
+                            <span class="metric-trend up"><i class="fa-solid fa-arrow-trend-up"></i> +12% tuần này</span>
+                        </div>
+                    </div>
+
+                    <div class="metric-card glass-panel" id="card-bids-sent">
+                        <div class="metric-icon bg-purple-glow">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </div>
+                        <div class="metric-data">
+                            <span class="metric-title">Đã chào thầu</span>
+                            <h3 class="metric-number" id="txt-bids-sent">0</h3>
+                            <span class="metric-trend up"><i class="fa-solid fa-arrow-trend-up"></i> Tỷ lệ thắng 17%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Revenue Chart Section -->
+                <div class="chart-section glass-panel">
+                    <div class="section-header">
+                        <h2><i class="fa-solid fa-chart-line text-cyan"></i> Doanh Thu 7 Ngày Qua</h2>
+                        <div class="chart-legend">
+                            <span class="legend-item"><span class="legend-dot bg-cyan"></span>Thu nhập ($)</span>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <!-- Custom SVG Chart for sleekness and lightness -->
+                        <svg class="revenue-chart" viewBox="0 0 500 180" id="svg-revenue-chart">
+                            <defs>
+                                <linearGradient id="chart-glow" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="var(--color-cyan)" stop-opacity="0.3"/>
+                                    <stop offset="100%" stop-color="var(--color-cyan)" stop-opacity="0.0"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Grid lines -->
+                            <line x1="40" y1="20" x2="480" y2="20" stroke="rgba(255,255,255,0.05)" stroke-dasharray="4"/>
+                            <line x1="40" y1="65" x2="480" y2="65" stroke="rgba(255,255,255,0.05)" stroke-dasharray="4"/>
+                            <line x1="40" y1="110" x2="480" y2="110" stroke="rgba(255,255,255,0.05)" stroke-dasharray="4"/>
+                            <line x1="40" y1="150" x2="480" y2="150" stroke="rgba(255,255,255,0.1)"/>
+                            
+                            <!-- Graph Area Glow -->
+                            <path d="M 40 150 L 40 120 L 113 90 L 186 115 L 260 70 L 333 50 L 406 80 L 480 30 L 480 150 Z" fill="url(#chart-glow)" id="chart-area-path"></path>
+                            <!-- Graph Line -->
+                            <path d="M 40 120 L 113 90 L 186 115 L 260 70 L 333 50 L 406 80 L 480 30" fill="none" stroke="var(--color-cyan)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="chart-line-path"></path>
+                            
+                            <!-- Dot indicators -->
+                            <circle cx="480" cy="30" r="5" fill="var(--color-cyan)" stroke="var(--color-bg-dark)" stroke-width="2" class="pulse-dot"></circle>
+                            
+                            <!-- Labels -->
+                            <text x="40" y="170" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">T2</text>
+                            <text x="113" y="170" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">T3</text>
+                            <text x="186" y="170" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">T4</text>
+                            <text x="260" y="170" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">T5</text>
+                            <text x="333" y="170" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">T6</text>
+                            <text x="406" y="170" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">T7</text>
+                            <text x="480" y="170" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">CN</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Live Scanner Widget - Máy Quét Trực Tiếp -->
+                <div class="scanner-section glass-panel" id="scanner-widget">
+                    <div class="section-header flex-header">
+                        <h2><i class="fa-solid fa-satellite-dish text-emerald"></i> Máy Quét Trực Tiếp</h2>
+                        <span class="scanner-status-badge" id="scanner-status-badge">
+                            <span class="scanner-status-dot"></span> <span id="scanner-status-text">Đang khởi tạo...</span>
+                        </span>
+                    </div>
+                    <div class="scanner-body">
+                        <!-- Radar Animation + Stats -->
+                        <div class="scanner-top-row">
+                            <div class="scanner-radar-container">
+                                <div class="radar-ring radar-ring-1"></div>
+                                <div class="radar-ring radar-ring-2"></div>
+                                <div class="radar-ring radar-ring-3"></div>
+                                <div class="radar-sweep" id="radar-sweep"></div>
+                                <div class="radar-center-dot"></div>
+                            </div>
+                            <div class="scanner-stats-col">
+                                <div class="scanner-stat-item">
+                                    <span class="scanner-stat-label"><i class="fa-solid fa-clock text-cyan"></i> Lần quét cuối</span>
+                                    <span class="scanner-stat-value" id="scanner-last-scan">--:--:--</span>
+                                </div>
+                                <div class="scanner-stat-item">
+                                    <span class="scanner-stat-label"><i class="fa-solid fa-briefcase text-emerald"></i> Job thực tìm thấy</span>
+                                    <span class="scanner-stat-value scanner-stat-highlight" id="scanner-jobs-found">0</span>
+                                </div>
+                                <button type="button" class="btn-scan-now" id="btn-scan-now" title="Kích hoạt quét thủ công ngay lập tức">
+                                    <i class="fa-solid fa-bolt"></i> Quét Ngay
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Mini Job Feed - 3 gần nhất -->
+                        <div class="scanner-feed">
+                            <span class="scanner-feed-title"><i class="fa-solid fa-rss text-emerald"></i> Job Mới Phát Hiện</span>
+                            <div class="scanner-feed-list" id="scanner-feed-list">
+                                <div class="scanner-feed-empty" id="scanner-feed-empty">
+                                    <i class="fa-solid fa-radar text-emerald" style="font-size: 16px; margin-bottom: 6px;"></i>
+                                    <br>Chưa có job nào được phát hiện. Nhấn "Quét Ngay" để bắt đầu.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Connector Health Dashboard Widget -->
+                <div class="connectors-section glass-panel">
+                    <div class="section-header flex-header">
+                        <h2><i class="fa-solid fa-network-wired text-cyan"></i> Sức Khỏe Kết Nối Nền Tảng</h2>
+                        <span class="live-badge" id="conn-global-status" style="background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.2); color: var(--color-emerald);">
+                            <span class="live-dot" style="background-color: var(--color-emerald);"></span> ONLINE
+                        </span>
+                    </div>
+                    <div class="connectors-list">
+                        <!-- Upwork Connector -->
+                        <div class="connector-item" id="conn-upwork">
+                            <div class="connector-identity">
+                                <div class="connector-status-dot active" id="dot-upwork"></div>
+                                <span class="connector-name"><i class="fa-brands fa-upwork text-emerald"></i> Upwork (Quốc tế)</span>
+                            </div>
+                            <div class="connector-stats">
+                                <span class="conn-ping"><i class="fa-solid fa-gauge-high"></i> <span id="ping-upwork">24ms</span></span>
+                                <span class="conn-bids"><i class="fa-solid fa-paper-plane text-purple"></i> <span id="bids-upwork">0</span></span>
+                            </div>
+                        </div>
+
+                        <!-- ugig.net Connector -->
+                        <div class="connector-item" id="conn-ugig">
+                            <div class="connector-identity">
+                                <div class="connector-status-dot active" id="dot-ugig"></div>
+                                <span class="connector-name"><i class="fa-solid fa-robot text-purple"></i> ugig.net (Agent)</span>
+                            </div>
+                            <div class="connector-stats">
+                                <span class="conn-ping"><i class="fa-solid fa-gauge-high"></i> <span id="ping-ugig">18ms</span></span>
+                                <span class="conn-bids"><i class="fa-solid fa-paper-plane text-purple"></i> <span id="bids-ugig">0</span></span>
+                            </div>
+                        </div>
+
+                        <!-- vLance Connector -->
+                        <div class="connector-item" id="conn-vlance">
+                            <div class="connector-identity">
+                                <div class="connector-status-dot active" id="dot-vlance"></div>
+                                <span class="connector-name"><i class="fa-solid fa-globe text-cyan"></i> vLance (Việt Nam)</span>
+                            </div>
+                            <div class="connector-stats">
+                                <span class="conn-ping"><i class="fa-solid fa-gauge-high"></i> <span id="ping-vlance">36ms</span></span>
+                                <span class="conn-bids"><i class="fa-solid fa-paper-plane text-purple"></i> <span id="bids-vlance">0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Revenue Optimization & AI Strategy Recommender -->
+                <div class="optimization-section glass-panel">
+                    <div class="section-header flex-header">
+                        <h2><i class="fa-solid fa-brain text-cyan"></i> Tối Ưu Doanh Thu & Gợi Ý AI</h2>
+                        <span class="optimization-badge" id="opt-badge"><i class="fa-solid fa-calculator"></i> REAL-TIME</span>
+                    </div>
+                    <div class="optimization-metrics">
+                        <div class="opt-metric-row">
+                            <div class="opt-metric-item">
+                                <span class="opt-lbl">Tỷ lệ chuyển đổi (Funnel)</span>
+                                <span class="opt-val" id="opt-conversion-rate">0.0%</span>
+                            </div>
+                            <div class="opt-metric-item">
+                                <span class="opt-lbl">Lợi nhuận ròng (Net Est.)</span>
+                                <span class="opt-val net-profit-val" id="opt-net-profit">$0.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="optimization-recommendations">
+                        <span class="rec-title"><i class="fa-solid fa-lightbulb text-amber"></i> Đề xuất chiến lược tối ưu:</span>
+                        <div class="rec-list" id="rec-list-container">
+                            <div class="rec-item">
+                                <i class="fa-solid fa-circle-info text-cyan"></i> Đang phân tích hiệu quả hoạt động để đưa ra đề xuất tối ưu chiến dịch...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Revenue Proof Ledger Section -->
+                <div class="revenue-ledger-section glass-panel" style="margin-top: 20px;">
+                    <div class="section-header flex-header">
+                        <h2><i class="fa-solid fa-receipt text-emerald"></i> Sổ Nhật Ký Minh Chứng Doanh Thu</h2>
+                        <button type="button" class="btn-action-small" id="btn-add-proof" style="background: rgba(16, 185, 129, 0.2); border: 1px solid rgba(16, 185, 129, 0.4); color: #10b981; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem; cursor: pointer;">
+                            <i class="fa-solid fa-plus"></i> Thêm Bằng Chứng
+                        </button>
+                    </div>
+                    
+                    <!-- Form thêm proof (ẩn mặc định) -->
+                    <form id="form-add-proof" class="deploy-form" style="display: none; margin-top: 15px; padding: 10px; background: rgba(255,255,255,0.02); border-radius: 6px; border: 1px dashed rgba(255,255,255,0.1);">
+                        <div class="form-row" style="display: flex; gap: 10px; margin-bottom: 8px;">
+                            <div class="form-group" style="flex: 1;">
+                                <label for="input-proof-platform" style="font-size: 0.75rem; color: rgba(255,255,255,0.6); display: block; margin-bottom: 4px;">Nền tảng</label>
+                                <select id="input-proof-platform" required style="width: 100%; padding: 6px; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: #fff;">
+                                    <option value="Upwork">Upwork</option>
+                                    <option value="Fiverr">Fiverr</option>
+                                    <option value="vLance">vLance</option>
+                                    <option value="Freelancer">Freelancer</option>
+                                    <option value="ugig.net">ugig.net</option>
+                                    <option value="Other">Khác</option>
+                                </select>
+                            </div>
+                            <div class="form-group" style="flex: 1;">
+                                <label for="input-proof-client" style="font-size: 0.75rem; color: rgba(255,255,255,0.6); display: block; margin-bottom: 4px;">Mã/Tên Khách hàng</label>
+                                <input type="text" id="input-proof-client" placeholder="Ví dụ: Apprentus" required style="width: 100%; padding: 6px; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: #fff;">
+                            </div>
+                        </div>
+                        <div class="form-row" style="display: flex; gap: 10px; margin-bottom: 8px;">
+                            <div class="form-group" style="flex: 1;">
+                                <label for="input-proof-amount" style="font-size: 0.75rem; color: rgba(255,255,255,0.6); display: block; margin-bottom: 4px;">Số tiền</label>
+                                <input type="number" id="input-proof-amount" min="1" placeholder="Ví dụ: 150" required style="width: 100%; padding: 6px; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: #fff;">
+                            </div>
+                            <div class="form-group" style="flex: 1;">
+                                <label for="input-proof-currency" style="font-size: 0.75rem; color: rgba(255,255,255,0.6); display: block; margin-bottom: 4px;">Loại tiền tệ</label>
+                                <select id="input-proof-currency" required style="width: 100%; padding: 6px; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: #fff;">
+                                    <option value="USD">USD ($)</option>
+                                    <option value="VND">VND (đ)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row" style="display: flex; gap: 10px; margin-bottom: 8px;">
+                            <div class="form-group" style="flex: 1;">
+                                <label for="input-proof-type" style="font-size: 0.75rem; color: rgba(255,255,255,0.6); display: block; margin-bottom: 4px;">Loại minh chứng</label>
+                                <select id="input-proof-type" required style="width: 100%; padding: 6px; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: #fff;">
+                                    <option value="screenshot">Screenshot (Ảnh chụp)</option>
+                                    <option value="invoice">Invoice (Hóa đơn)</option>
+                                    <option value="bank_statement">Bank Statement (Sao kê)</option>
+                                    <option value="other">Khác</option>
+                                </select>
+                            </div>
+                            <div class="form-group" style="flex: 1;">
+                                <label for="input-proof-status" style="font-size: 0.75rem; color: rgba(255,255,255,0.6); display: block; margin-bottom: 4px;">Trạng thái</label>
+                                <select id="input-proof-status" required style="width: 100%; padding: 6px; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: #fff;">
+                                    <option value="verified">Đã xác minh (Verified)</option>
+                                    <option value="pending">Chờ xác minh (Pending)</option>
+                                    <option value="simulated">Mô phỏng (Simulated)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 10px; margin-top: 12px;">
+                            <button type="submit" class="btn-deploy" style="margin: 0; flex: 1; padding: 6px; font-size: 0.85rem;">Lưu Proof</button>
+                            <button type="button" class="btn-reset-demo" id="btn-cancel-proof" style="margin: 0; padding: 6px; border: 1px solid rgba(255,255,255,0.15); font-size: 0.85rem;">Hủy</button>
+                        </div>
+                    </form>
+
+                    <!-- Danh sách proofs -->
+                    <div id="revenue-proof-list" style="max-height: 180px; overflow-y: auto; margin-top: 15px; display: flex; flex-direction: column; gap: 8px;">
+                        <div style="text-align: center; color: rgba(255,255,255,0.3); font-size: 0.85rem; padding: 15px 0;">Không có minh chứng doanh thu nào.</div>
+                    </div>
+                </div>
+
+                <!-- AI Bidding Brain Settings Panel -->
+                <div class="ai-settings-section glass-panel">
+                    <div class="section-header">
+                        <h2><i class="fa-solid fa-brain text-purple"></i> Cấu Hình AI Bidding Brain</h2>
+                    </div>
+                    <form id="form-ai-settings" class="deploy-form">
+                        <div class="form-row">
+                            <div class="form-group" style="flex: 1;">
+                                <label for="select-ai-provider">AI Provider</label>
+                                <select id="select-ai-provider" style="width: 100%;">
+                                    <option value="9router">9Router (Local API)</option>
+                                    <option value="openai">OpenAI Direct</option>
+                                </select>
+                            </div>
+                            <div class="form-group" style="flex: 1;">
+                                <label for="select-ai-model">AI Model</label>
+                                <select id="select-ai-model" style="width: 100%;">
+                                    <option value="auto">Auto (9Router)</option>
+                                    <option value="gpt-4o">GPT-4o</option>
+                                    <option value="claude-3-5-sonnet">Claude 3.5 Sonnet</option>
+                                    <option value="deepseek-chat">DeepSeek Chat</option>
+                                    <option value="gemini-1.5-flash">Gemini 1.5 Flash</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group" style="margin-bottom: 12px;">
+                            <label for="input-system-prompt">Custom System Prompt Override</label>
+                            <textarea id="input-system-prompt" rows="3" style="width: 100%; font-family: monospace; font-size: 0.8rem; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.15); border-radius: 4px; color: #fff; padding: 8px; resize: vertical;" placeholder="Bỏ trống để sử dụng System Prompt mặc định..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-deploy" id="btn-save-ai-settings" style="margin: 0; padding: 8px; font-size: 0.85rem; background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(6, 182, 212, 0.15)); border: 1px solid rgba(139, 92, 246, 0.35); color: #c084fc; width: 100%;">
+                            <i class="fa-solid fa-floppy-disk"></i> Lưu Cấu Hình AI
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Deploy Agent Form Panel -->
+                <div class="deploy-section glass-panel">
+                    <div class="section-header">
+                        <h2><i class="fa-solid fa-plus-circle text-purple"></i> Bổ Nhiệm AI Agent Mới</h2>
+                    </div>
+                    <form id="form-deploy-agent" class="deploy-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="input-agent-name">Tên Agent</label>
+                                <input type="text" id="input-agent-name" placeholder="Ví dụ: DevPro Agent" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="select-agent-role">Vai Trò Chuyên Môn</label>
+                                <select id="select-agent-role" required>
+                                    <option value="developer">Full-stack Developer</option>
+                                    <option value="copywriter">AI Copywriter & Marketer</option>
+                                    <option value="analyst">Data Analyst & Researcher</option>
+                                    <option value="translator">Multi-lang Translator</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="select-agent-platform">Sàn Việc Mục Tiêu</label>
+                                <select id="select-agent-platform" required>
+                                    <option value="all">Tất cả các sàn (Upwork, ugig, vLance)</option>
+                                    <option value="upwork">Upwork (Quốc tế - USD)</option>
+                                    <option value="ugig">ugig.net (Chuyên Agent - USD)</option>
+                                    <option value="vlance">vLance (Việt Nam - VND/USD)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="input-agent-rate">Mức Lương Tối Thiểu ($/giờ)</label>
+                                <input type="number" id="input-agent-rate" min="5" max="150" value="25" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-deploy" id="btn-submit-deploy">
+                            <i class="fa-solid fa-paper-plane-launch"></i> Kích Hoạt & Cấp Căn Cước Agent
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- RIGHT COLUMN: FLEET OVERVIEW & LIVE SCANNER LOGS -->
+            <section class="grid-column col-right">
+                
+                <!-- Agent Fleet Grid -->
+                <div class="fleet-section glass-panel">
+                    <div class="section-header flex-header">
+                        <h2><i class="fa-solid fa-users-gear text-emerald"></i> Đội Ngũ AI Agent Hiện Tại (<span id="txt-agent-count">3</span>)</h2>
+                        <button type="button" class="btn-reset-demo" id="btn-reset-demo" title="Khởi động lại toàn bộ dữ liệu giả lập về ban đầu">
+                            <i class="fa-solid fa-rotate-right"></i> Reset Demo
+                        </button>
+                    </div>
+                    
+                    <!-- Advanced Filter Controls -->
+                    <div class="fleet-filters">
+                        <div class="filter-group">
+                            <label for="filter-role"><i class="fa-solid fa-user-tag text-purple"></i> Vai trò:</label>
+                            <select id="filter-role" class="filter-select">
+                                <option value="all">Tất cả vai trò</option>
+                                <option value="developer">Full-stack Developer</option>
+                                <option value="copywriter">AI Copywriter & Marketer</option>
+                                <option value="analyst">Data Analyst & Researcher</option>
+                                <option value="translator">Multi-lang Translator</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="filter-status"><i class="fa-solid fa-circle-info text-cyan"></i> Trạng thái:</label>
+                            <select id="filter-status" class="filter-select">
+                                <option value="all">Tất cả trạng thái</option>
+                                <option value="idle">Đang ngủ (Idle)</option>
+                                <option value="scanning">Đang quét Job</option>
+                                <option value="bidding">Đang thầu</option>
+                                <option value="working">Đang code/làm việc</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="agent-list" id="agent-cards-container">
+                        <!-- Dynamic Agents Cards will be injected here by JS -->
+                        <div class="agent-card-loading">Đang tải cấu hình Agent...</div>
+                    </div>
+                </div>
+
+                <!-- Operator Approval Workflow Queue -->
+                <div class="approval-section glass-panel" id="approval-queue-container">
+                    <div class="section-header flex-header">
+                        <h2><i class="fa-solid fa-user-check text-amber"></i> Hàng Đợi Duyệt Đề Xuất (<span id="txt-approval-count">0</span>)</h2>
+                        <span class="pending-badge animate-pulse" id="approval-alert-badge" style="display: none;"><i class="fa-solid fa-circle-exclamation"></i> CẦN DUYỆT</span>
+                    </div>
+                    <div class="approval-list" id="approval-cards-container">
+                        <!-- Dynamic Pending Proposals will be injected here by JS -->
+                        <div class="approval-card-empty">
+                            <i class="fa-solid fa-clipboard-check text-emerald" style="font-size: 20px; margin-bottom: 8px;"></i>
+                            <br>Không có đề xuất thầu nào đang chờ phê duyệt.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manual First-Dollar Pilot Board -->
+                <div class="manual-pilot-section glass-panel" id="manual-pilot-board">
+                    <div class="section-header flex-header">
+                        <h2><i class="fa-solid fa-clipboard-list text-cyan"></i> Manual Pilot Board (<span id="txt-pilot-submission-count">0</span>)</h2>
+                        <div class="manual-pilot-header-actions">
+                            <button type="button" class="btn-pilot-export" id="btn-export-pilot-pack" title="Xuáº¥t gÃ³i proposal thá»§ cÃ´ng Ä‘á»ƒ ná»™p bÃªn ngoÃ i AgentGig">
+                                <i class="fa-solid fa-file-export"></i> Export pack
+                            </button>
+                            <span class="manual-pilot-mode-badge"><i class="fa-solid fa-shield-halved"></i> LIVE-READONLY</span>
+                        </div>
+                    </div>
+                    <div class="manual-pilot-subtitle">
+                        Gói nộp thủ công từ RemoteOK/manual: copy proposal, mở job gốc, nộp ngoài repo, rồi cập nhật trạng thái pilot.
+                    </div>
+                    <div class="manual-pilot-list" id="pilot-submissions-container">
+                        <div class="manual-pilot-empty">
+                            <i class="fa-solid fa-inbox text-cyan"></i>
+                            <br>Chưa có gói nộp thủ công nào. Duyệt một proposal trong live-readonly để tạo gói pilot.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Autonomous Marketing & Social Media Campaign Cockpit -->
+                <div class="marketing-section glass-panel">
+                    <div class="section-header flex-header">
+                        <h2><i class="fa-solid fa-share-nodes text-purple"></i> Tiếp Thị AI & Xây Dựng Fanpage</h2>
+                        <div class="marketing-actions">
+                            <button type="button" class="btn-wizard-fanpage" id="btn-wizard-fanpage" title="Kích hoạt Setup Wizard cho AI tự động khởi tạo Fanpage, cover, avatar và bio quảng bá">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Tạo Fanpage AI
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Fanpage Status Cards -->
+                    <div class="fanpage-grid">
+                        <div class="fanpage-card card-facebook" id="page-facebook">
+                            <div class="fanpage-identity">
+                                <i class="fa-brands fa-facebook"></i>
+                                <div class="fanpage-info">
+                                    <span class="page-name">AgentGig Agency</span>
+                                    <span class="page-status status-unbuilt" id="status-fb"><i class="fa-solid fa-circle-minus"></i> Chưa khởi tạo</span>
+                                </div>
+                            </div>
+                            <div class="fanpage-stats">
+                                <span class="stat-num" id="followers-fb">0</span>
+                                <span class="stat-lbl">Followers</span>
+                            </div>
+                        </div>
+
+                        <div class="fanpage-card card-linkedin" id="page-linkedin">
+                            <div class="fanpage-identity">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                                <div class="fanpage-info">
+                                    <span class="page-name">AgentGig.ai Inc.</span>
+                                    <span class="page-status status-unbuilt" id="status-li"><i class="fa-solid fa-circle-minus"></i> Chưa khởi tạo</span>
+                                </div>
+                            </div>
+                            <div class="fanpage-stats">
+                                <span class="stat-num" id="followers-li">0</span>
+                                <span class="stat-lbl">Connections</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Live Social Feed mock-ups -->
+                    <div class="social-feed-container">
+                        <span class="feed-header-title"><i class="fa-solid fa-newspaper text-purple"></i> Nhật Ký PR Dự Án Tuyển Dụng</span>
+                        <div class="marketing-feed" id="marketing-feed-container">
+                            <div class="marketing-feed-empty" id="marketing-feed-empty">
+                                <i class="fa-solid fa-rss text-purple" style="font-size: 20px; margin-bottom: 8px;"></i>
+                                <br>Chưa có chiến dịch tiếp thị hoặc dự án nào được PR.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Logs / Autopilot Terminal Feed -->
+                <div class="log-section glass-panel">
+                    <div class="section-header">
+                        <h2><i class="fa-solid fa-terminal text-cyan"></i> Bảng Hoạt Động & Logs Săn Việc Tự Động</h2>
+                        <span class="live-badge"><span class="live-dot"></span> LIVE</span>
+                    </div>
+                    <div class="log-terminal" id="log-terminal-feed">
+                        <div class="log-line system-msg">[HỆ THỐNG] Khởi tạo Dashboard thành công. Bật "CHẾ ĐỘ AUTOPILOT" ở góc phải màn hình để các Agent bắt đầu đi tìm việc tự động.</div>
+                        <div class="log-line system-msg">[HỆ THỐNG] Đang chờ lệnh kích hoạt...</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- FOOTER -->
+        <footer class="app-footer">
+            <p>AgentGig.ai © 2026 • Hệ thống tự động hóa tìm việc & kiếm thu nhập bằng AI Agent.</p>
+        </footer>
+    </div>
+
+    <!-- Proposal Preview Modal -->
+    <div id="proposal-modal" class="modal-overlay">
+        <div class="modal-content glass-panel">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-file-signature text-purple"></i> Chi Tiết Dự Án & Đề Xuất Thầu</h3>
+                <button class="modal-close" id="modal-close-btn" title="Đóng cửa sổ">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h4 class="section-title"><i class="fa-solid fa-briefcase text-cyan"></i> Dự Án Tìm Thấy</h4>
+                    <div class="job-detail-box">
+                        <div class="job-meta-row">
+                            <span class="job-meta-item"><i class="fa-solid fa-building text-purple"></i> <strong id="modal-job-client">Apex E-commerce</strong></span>
+                            <span class="job-meta-item"><i class="fa-solid fa-dollar-sign text-emerald"></i> <strong id="modal-job-budget">$850</strong></span>
+                            <span class="job-meta-item"><i class="fa-solid fa-globe text-cyan"></i> <strong id="modal-job-platform">ugig.net</strong></span>
+                        </div>
+                        <h5 class="job-title-highlight" id="modal-job-title">Phân tích tập dữ liệu khách hàng 500k dòng để tối ưu chi phí quảng cáo</h5>
+                        <p class="job-desc-text" id="modal-job-desc">Cần xử lý file CSV lớn chứa thông tin giao dịch, làm sạch dữ liệu, phân khúc khách hàng (Clustering RFM) và lập báo cáo đề xuất tối ưu.</p>
+                    </div>
+                </div>
+                
+                <div class="modal-section" style="margin-top: 20px;">
+                    <div class="section-title-row" style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 8px;">
+                        <h4 class="section-title" style="margin: 0; margin-right: auto;"><i class="fa-solid fa-robot text-purple"></i> AI Proposal Draft</h4>
+                        <span class="match-score-badge" id="modal-match-score">Điểm phù hợp: 95%</span>
+                        <span class="match-score-badge" id="modal-job-score" style="background: rgba(6, 182, 212, 0.1); border-color: rgba(6, 182, 212, 0.3); color: var(--color-cyan);">⚡ Score: --/100</span>
+                        <span class="match-score-badge" id="modal-ai-allowed" style="background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.3); color: var(--color-emerald);">🤖 AI Allowed</span>
+                    </div>
+                    <div id="modal-ai-allowed-reason" style="font-size: 0.75rem; color: var(--color-text-secondary); margin-bottom: 12px; font-style: italic; border-left: 2px solid rgba(255,255,255,0.1); padding-left: 8px;"></div>
+                    <div class="proposal-box">
+                        <p class="proposal-text" id="modal-proposal-text">Kính gửi ban quản trị Apex, tôi có kinh nghiệm xử lý tập dữ liệu lớn qua Pandas/SQL. Tôi sẽ phân khúc khách hàng theo chuẩn RFM và phân tích xu hướng mua hàng để chỉ ra chính xác nhóm sản phẩm sinh lời tốt nhất...</p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="modal-agent-signer">
+                    <span id="modal-agent-name">Được đề xuất bởi: OmniAnalyst-AI</span>
+                </div>
+                <button type="button" class="btn-modal-close" id="btn-modal-close-action">Đóng Cửa Sổ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Core, API Client & App Script Tags -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

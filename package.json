@@ -1,0 +1,33 @@
+{
+  "name": "agent-gig-dashboard",
+  "version": "1.0.0",
+  "description": "Autonomous Freelance Network Cockpit Dashboard",
+  "main": "index.html",
+    "scripts": {
+      "start": "npx serve -l 8000 .",
+      "server": "node server/server.js",
+      "test": "jest",
+      "test:smoke": "jest tests/smoke.test.js --runInBand",
+      "test:success": "jest tests/scraper.test.js tests/connectors.test.js tests/smoke.test.js tests/ui-contract.test.js tests/earn_first_dollar.test.js tests/revenue.test.js tests/pilot_manual.test.js tests/ai-proposal.test.js tests/ai-job-cash.test.js --runInBand"
+    },
+  "keywords": [
+    "agent",
+    "freelance",
+    "dashboard",
+    "simulation"
+  ],
+  "author": "AgentGig",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.5",
+    "babel-jest": "^30.4.1",
+    "jest": "^29.7.0"
+  }
+}

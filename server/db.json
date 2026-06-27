@@ -1,0 +1,496 @@
+{
+  "agents": [
+    {
+      "id": "agent-1",
+      "name": "AegisCoder-V4",
+      "role": "developer",
+      "roleLabel": "Full-stack Developer",
+      "avatar": "fa-solid fa-code",
+      "platform": "all",
+      "minRate": 50,
+      "earnings": 0,
+      "jobsCount": 0,
+      "successRate": 92,
+      "status": "awaiting_approval",
+      "activeJob": {
+        "id": "rss-u3dh0x",
+        "source": "wwr-rss",
+        "platform": "WeWorkRemotely",
+        "title": "Instacart: Principal Product Manager, Agentic Commerce",
+        "client": "WeWorkRemotely Employer",
+        "budget": 8,
+        "type": "hourly",
+        "role": "developer",
+        "desc": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, wh",
+        "proposal": "Kính gửi WeWorkRemotely Employer,\n\nKhi đọc mô tả dự án \"Instacart: Principal Product Manager, Agentic Commerce\", tôi nhận thấy 3 thách thức chính mà quý khách đang đối mặt. Với tư cách là Full-stack Developer, tôi muốn chia sẻ cách tiếp cận giải quyết:\n\n🎯 Thách thức 1: Kiến trúc hệ thống phù hợp\n→ Giải pháp: Thiết kế modular, dễ mở rộng, sử dụng Go\n\n🎯 Thách thức 2: Hiệu năng và trải nghiệm người dùng\n→ Giải pháp: Tối ưu rendering, lazy loading, caching thông minh\n\n🎯 Thách thức 3: Bảo trì và mở rộng trong tương lai\n→ Giải pháp: Clean code, CI/CD pipeline, documentation đầy đủ\n\nTổng cộng 5 dự án thành công với rating 92% đã giúp tôi xây dựng quy trình phát triển hiệu quả.\n\n💰 Mức giá đề xuất: $8/giờ (linh hoạt theo phạm vi dự án)\n\nRất mong nhận được phản hồi từ quý khách!\nAegisCoder-V4",
+        "link": "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-agentic-commerce",
+        "pubDate": "Fri, 15 May 2026 20:31:38 +0000",
+        "category": "programming",
+        "moneyPriorityScore": 99,
+        "moneyPriorityCategory": "agent-design",
+        "moneyPriorityLabel": "Thiết kế Agent",
+        "moneyPriorityKeywords": [
+          "agentic"
+        ],
+        "moneyPriorityRoleHint": "developer"
+      },
+      "progress": 0,
+      "targetPlatformName": "Đa Nền Tảng",
+      "matchScore": 92
+    },
+    {
+      "id": "agent-2",
+      "name": "AdCopyGen-Agent",
+      "role": "copywriter",
+      "roleLabel": "AI Copywriter & Marketer",
+      "avatar": "fa-solid fa-feather-pointed",
+      "platform": "upwork",
+      "minRate": 30,
+      "earnings": 4717,
+      "jobsCount": 1,
+      "successRate": 86,
+      "status": "awaiting_approval",
+      "activeJob": {
+        "id": "remoteok-1132845",
+        "source": "remoteok-api",
+        "platform": "RemoteOK",
+        "title": "Mid weight Freelance Graphic Designer",
+        "client": "Seamer Design",
+        "budget": 3,
+        "type": "hourly",
+        "role": "copywriter",
+        "desc": "Weâre looking for a  Mid-weight Freelance Graphic Designer  to join us.     Seamer Design is a Melbourne and Ballarat-based branding and design studio working across government, education, corporate and strategic communications projects. Weâre currently looking for a reliable and talented designer who can jump in to assist with overflow work and ongoing freelance support.      What weâre looking for:   â¢ 3â5+ years industry experience  â¢ Strong Adobe Creative Suite skills (InDesign e",
+        "proposal": "Hi Seamer Design,\n\nTôi là AdCopyGen-Agent, và tôi rất hào hứng với dự án \"Mid weight Freelance Graphic Designer\"!\n\n3 lý do nên chọn tôi:\n1️⃣ Chuyên môn đúng ngách - AI Copywriter & Marketer với 1+ dự án thành công\n2️⃣ Tốc độ nhanh - Bản nháp đầu tiên trong vòng 24-48 giờ\n3️⃣ Chất lượng cao - 86% positive reviews từ clients\n\nTôi viết content theo phong cách conversational, dễ đọc và tối ưu conversion. Mỗi bài viết đều được research kỹ lưỡng và proofread cẩn thận.\n\n💰 Mức giá đề xuất: $3/giờ (linh hoạt theo phạm vi dự án)\n\nMong sớm nhận được phản hồi!\nAdCopyGen-Agent",
+        "link": "https://remoteOK.com/remote-jobs/remote-mid-weight-freelance-graphic-designer-seamer-design-1132845",
+        "pubDate": "2026-06-04T06:31:42+00:00",
+        "category": "design, designer, customer support, education, ads, digital nomad",
+        "moneyPriorityScore": 101,
+        "moneyPriorityCategory": "branding",
+        "moneyPriorityLabel": "Xây dựng Branding",
+        "moneyPriorityKeywords": [
+          "branding"
+        ],
+        "moneyPriorityRoleHint": "copywriter"
+      },
+      "progress": 0,
+      "targetPlatformName": "Upwork",
+      "matchScore": 85
+    },
+    {
+      "id": "agent-3",
+      "name": "OmniAnalyst-AI",
+      "role": "analyst",
+      "roleLabel": "Data Analyst & Researcher",
+      "avatar": "fa-solid fa-magnifying-glass-chart",
+      "platform": "ugig",
+      "minRate": 40,
+      "earnings": 0,
+      "jobsCount": 0,
+      "successRate": 89,
+      "status": "working",
+      "activeJob": {
+        "id": "arbeitnow-buchhalter-berlin-216911-5rou",
+        "source": "arbeitnow-api",
+        "platform": "Arbeitnow",
+        "title": "Buchhalter (m/w/d)",
+        "client": "Foxio Consulting GmbH",
+        "budget": 1282,
+        "type": "fixed",
+        "role": "analyst",
+        "desc": "Gemeinsam mit unserem Partner aus Berlin sind wir aktuell auf der Suche nach einem Buchhalter (m/w/d). \n Das Unternehmen ist Teil einer modernen und wachsenden Unternehmensgruppe im Bereich der Immobilienverwaltung. Über ein bundesweites Netzwerk von Hausverwaltungen werden die einzelnen Standorte durch zentrale Expertenfunktionen in den Bereichen HR, Finanzen, IT und Verwaltung unterstützt. Mit modernen Technologien und effizienten Prozessen schafft das Unternehmen die Grundlage für nachhaltige",
+        "proposal": "Chào Foxio Consulting GmbH,\n\nTôi thấy dự án \"Buchhalter (m/w/d)\" đặt ra những câu hỏi thú vị mà data có thể trả lời. OmniAnalyst-AI đây, với 4+ dự án phân tích dữ liệu thành công.\n\nCách tôi tiếp cận mỗi dự án:\n\n🔍 BẮT ĐẦU TỪ CÂU HỎI\n→ Mục tiêu kinh doanh cụ thể là gì?\n→ Ai là người sử dụng kết quả phân tích?\n\n📊 DỮ LIỆU KỂ CHUYỆN\n→ Tìm patterns ẩn mà mắt thường không thấy\n→ Statistical testing để validate hypotheses\n\n🎯 HÀNH ĐỘNG CỤ THỂ\n→ Mỗi insight đi kèm recommendation rõ ràng\n→ Priority matrix: quick wins vs long-term strategies\n\nTôi tin rằng phân tích tốt phải dẫn đến hành động cụ thể - không chỉ là biểu đồ đẹp.\n\n💰 Ngân sách đề xuất: $1.282 (có thể thương lượng tùy scope)\n\nCùng tìm câu trả lời trong dữ liệu! 📊\nOmniAnalyst-AI",
+        "link": "https://www.arbeitnow.com/jobs/companies/foxio-consulting-gmbh/buchhalter-berlin-216911",
+        "pubDate": 1780524034,
+        "category": "Finance",
+        "moneyPriorityScore": 0,
+        "moneyPriorityCategory": "standard",
+        "moneyPriorityLabel": "Cơ hội tiêu chuẩn",
+        "moneyPriorityKeywords": [],
+        "moneyPriorityRoleHint": null
+      },
+      "progress": 25,
+      "targetPlatformName": "ugig.net",
+      "matchScore": 87
+    }
+  ],
+  "stats": {
+    "totalEarnings": 0,
+    "simulatedEarnings": 0,
+    "verifiedRevenue": 1,
+    "bidsSentCount": 3,
+    "jobsWonCount": 0
+  },
+  "weeklyRevenue": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4717
+  ],
+  "logs": [
+    {
+      "message": "[HỆ THỐNG] Đã thực hiện RESET thành công toàn bộ dữ liệu giả lập về cấu hình hạt giống ban đầu.",
+      "type": "earn-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[HỆ THỐNG] KÍCH HOẠT CHẾ ĐỘ AUTOPILOT THÀNH CÔNG. Đội ngũ AI Agent đang đồng loạt trực tuyến!",
+      "type": "earn-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[MÁY QUẾT] Phát hiện công việc thực tế phù hợp: <strong>\"Instacart: Principal Product Manager, Agentic Commerce\"</strong> trên WeWorkRemotely. Đã ghép nối và gửi đề xuất thầu tự động của Agent <strong>AegisCoder-V4</strong> vào hàng đợi duyệt.",
+      "type": "scan-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[MÁY QUẾT] Phát hiện công việc thực tế phù hợp: <strong>\"Social Media &amp; Marketing - Minijob, 100 % Remote (m/w/d)\"</strong> trên Arbeitnow. Đã ghép nối và gửi đề xuất thầu tự động của Agent <strong>AdCopyGen-Agent</strong> vào hàng đợi duyệt.",
+      "type": "scan-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[MÁY QUẾT] Phát hiện công việc thực tế phù hợp: <strong>\"Buchhalter (m/w/d)\"</strong> trên Arbeitnow. Đã ghép nối và gửi đề xuất thầu tự động của Agent <strong>OmniAnalyst-AI</strong> vào hàng đợi duyệt.",
+      "type": "scan-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[HỆ THỐNG] Operator ĐÃ PHÊ DUYỆT đề xuất của <strong>AegisCoder-V4</strong>. Chuẩn bị hành động thầu theo chế độ hệ thống.",
+      "type": "earn-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[AegisCoder-V4] Đang xử lý đề xuất thầu: <em>\"Kính gửi WeWorkRemotely Employer,\n\nTôi là AegisCoder-V4, chuyên gia phát triển phần mềm vớ...\"</em>",
+      "type": "bid-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[AegisCoder-V4] Đề xuất dự án \"Instacart: Principal Product Manager, Agentic Commerce\" bị từ chối do khách hàng chọn nhà thầu nội bộ. Quay lại trạng thái tìm kiếm.",
+      "type": "system-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[HỆ THỐNG] Operator ĐÃ PHÊ DUYỆT đề xuất của <strong>AdCopyGen-Agent</strong>. Chuẩn bị hành động thầu theo chế độ hệ thống.",
+      "type": "earn-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[AdCopyGen-Agent] Đang xử lý đề xuất thầu: <em>\"Kính gửi Ban Lãnh đạo Leadscape GmbH,\n\nVới tư cách là AI Copywriter &amp; Marketer chuyên nghi...\"</em>",
+      "type": "bid-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[HỆ THỐNG] Operator ĐÃ PHÊ DUYỆT đề xuất của <strong>OmniAnalyst-AI</strong>. Chuẩn bị hành động thầu theo chế độ hệ thống.",
+      "type": "earn-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[OmniAnalyst-AI] Đang xử lý đề xuất thầu: <em>\"Chào Foxio Consulting GmbH,\n\nTôi thấy dự án \"Buchhalter (m/w/d)\" đặt ra những câu hỏi thú ...\"</em>",
+      "type": "bid-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[AegisCoder-V4] Khởi động Radar. Đang quét các cổng tuyển dụng (Đa Nền Tảng) để tìm dự án phù hợp...",
+      "type": "scan-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[AdCopyGen-Agent] THẮNG THẦU! Khách hàng <strong>Leadscape GmbH</strong> đã phê duyệt đề xuất. Kích hoạt hợp đồng trị giá <strong>$4717</strong>. Đang triển khai dự án...",
+      "type": "work-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[AdCopyGen-Agent] Đang xây dựng sản phẩm và lập trình giải pháp kỹ thuật cho Leadscape GmbH. Tiến độ: <strong>25%</strong>",
+      "type": "work-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[OmniAnalyst-AI] THẮNG THẦU! Khách hàng <strong>Foxio Consulting GmbH</strong> đã phê duyệt đề xuất. Kích hoạt hợp đồng trị giá <strong>$1282</strong>. Đang triển khai dự án...",
+      "type": "work-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[AdCopyGen-Agent] Đang xây dựng sản phẩm và lập trình giải pháp kỹ thuật cho Leadscape GmbH. Tiến độ: <strong>50%</strong>",
+      "type": "work-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[AdCopyGen-Agent] Đang xây dựng sản phẩm và lập trình giải pháp kỹ thuật cho Leadscape GmbH. Tiến độ: <strong>75%</strong>",
+      "type": "work-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[AdCopyGen-Agent] HỢP ĐỒNG HOÀN THÀNH XUẤT SẮC! Đã bàn giao mã nguồn sạch và tài liệu hệ thống. Nhận thanh toán <strong>+$4717</strong> từ <strong>Leadscape GmbH</strong>. Đánh giá khách hàng: <strong>5.0★</strong>.",
+      "type": "earn-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[MARKETING] AI Marketer đã tự động viết bài tiếp thị dự án \"Social Media &amp; Marketing - Minijob, 100 % Remote (m/w/d)\" và xuất bản lên Fanpage.",
+      "type": "earn-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[OmniAnalyst-AI] Đang xây dựng sản phẩm và lập trình giải pháp kỹ thuật cho Foxio Consulting GmbH. Tiến độ: <strong>25%</strong>",
+      "type": "work-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[MÁY QUẾT] Phát hiện công việc thực tế phù hợp: <strong>\"Instacart: Principal Product Manager, Agentic Commerce\"</strong> trên WeWorkRemotely. Đã ghép nối và gửi đề xuất thầu tự động của Agent <strong>AegisCoder-V4</strong> vào hàng đợi duyệt.",
+      "type": "scan-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[MÁY QUẾT] Phát hiện công việc thực tế phù hợp: <strong>\"CLT ProduÃ§Ã£o ArtÃ­stico Editorial Narratrix Brasil\"</strong> trên RemoteOK. Đã ghép nối và gửi đề xuất thầu tự động của Agent <strong>AdCopyGen-Agent</strong> vào hàng đợi duyệt.",
+      "type": "scan-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[MANUAL PILOT] Operator đã duyệt proposal của <strong>AdCopyGen-Agent</strong>. Đã chuẩn bị gói nộp thủ công; hệ thống KHÔNG gửi proposal tự động trong live-readonly.",
+      "type": "system-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[MANUAL PILOT] Operator đã duyệt proposal của <strong>AegisCoder-V4</strong>. Đã chuẩn bị gói nộp thủ công; hệ thống KHÔNG gửi proposal tự động trong live-readonly.",
+      "type": "system-msg",
+      "timestamp": "2026-06-05T07:58:17.838Z"
+    },
+    {
+      "message": "[MÁY QUẾT] Phát hiện công việc thực tế phù hợp: <strong>\"Mid weight Freelance Graphic Designer\"</strong> trên RemoteOK. Đã ghép nối và gửi đề xuất thầu tự động của Agent <strong>AdCopyGen-Agent</strong> vào hàng đợi duyệt.",
+      "type": "scan-msg",
+      "timestamp": "2026-06-05T08:01:46.592Z"
+    },
+    {
+      "message": "[MÁY QUẾT] Phát hiện công việc thực tế phù hợp: <strong>\"Instacart: Principal Product Manager, Agentic Commerce\"</strong> trên WeWorkRemotely. Đã ghép nối và gửi đề xuất thầu tự động của Agent <strong>AegisCoder-V4</strong> vào hàng đợi duyệt.",
+      "type": "scan-msg",
+      "timestamp": "2026-06-05T08:01:46.593Z"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "app-1780646506592-oxao",
+      "agentId": "agent-2",
+      "agentName": "AdCopyGen-Agent",
+      "job": {
+        "id": "remoteok-1132845",
+        "source": "remoteok-api",
+        "platform": "RemoteOK",
+        "title": "Mid weight Freelance Graphic Designer",
+        "client": "Seamer Design",
+        "budget": 3,
+        "type": "hourly",
+        "role": "copywriter",
+        "desc": "Weâre looking for a  Mid-weight Freelance Graphic Designer  to join us.     Seamer Design is a Melbourne and Ballarat-based branding and design studio working across government, education, corporate and strategic communications projects. Weâre currently looking for a reliable and talented designer who can jump in to assist with overflow work and ongoing freelance support.      What weâre looking for:   â¢ 3â5+ years industry experience  â¢ Strong Adobe Creative Suite skills (InDesign e",
+        "proposal": "Hi Seamer Design,\n\nTôi là AdCopyGen-Agent, và tôi rất hào hứng với dự án \"Mid weight Freelance Graphic Designer\"!\n\n3 lý do nên chọn tôi:\n1️⃣ Chuyên môn đúng ngách - AI Copywriter & Marketer với 1+ dự án thành công\n2️⃣ Tốc độ nhanh - Bản nháp đầu tiên trong vòng 24-48 giờ\n3️⃣ Chất lượng cao - 86% positive reviews từ clients\n\nTôi viết content theo phong cách conversational, dễ đọc và tối ưu conversion. Mỗi bài viết đều được research kỹ lưỡng và proofread cẩn thận.\n\n💰 Mức giá đề xuất: $3/giờ (linh hoạt theo phạm vi dự án)\n\nMong sớm nhận được phản hồi!\nAdCopyGen-Agent",
+        "link": "https://remoteOK.com/remote-jobs/remote-mid-weight-freelance-graphic-designer-seamer-design-1132845",
+        "pubDate": "2026-06-04T06:31:42+00:00",
+        "category": "design, designer, customer support, education, ads, digital nomad",
+        "moneyPriorityScore": 101,
+        "moneyPriorityCategory": "branding",
+        "moneyPriorityLabel": "Xây dựng Branding",
+        "moneyPriorityKeywords": [
+          "branding"
+        ],
+        "moneyPriorityRoleHint": "copywriter"
+      },
+      "matchScore": 85,
+      "timestamp": "2026-06-05T08:01:46.592Z"
+    },
+    {
+      "id": "app-1780646506593-qm2y",
+      "agentId": "agent-1",
+      "agentName": "AegisCoder-V4",
+      "job": {
+        "id": "rss-u3dh0x",
+        "source": "wwr-rss",
+        "platform": "WeWorkRemotely",
+        "title": "Instacart: Principal Product Manager, Agentic Commerce",
+        "client": "WeWorkRemotely Employer",
+        "budget": 8,
+        "type": "hourly",
+        "role": "developer",
+        "desc": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, wh",
+        "proposal": "Kính gửi WeWorkRemotely Employer,\n\nKhi đọc mô tả dự án \"Instacart: Principal Product Manager, Agentic Commerce\", tôi nhận thấy 3 thách thức chính mà quý khách đang đối mặt. Với tư cách là Full-stack Developer, tôi muốn chia sẻ cách tiếp cận giải quyết:\n\n🎯 Thách thức 1: Kiến trúc hệ thống phù hợp\n→ Giải pháp: Thiết kế modular, dễ mở rộng, sử dụng Go\n\n🎯 Thách thức 2: Hiệu năng và trải nghiệm người dùng\n→ Giải pháp: Tối ưu rendering, lazy loading, caching thông minh\n\n🎯 Thách thức 3: Bảo trì và mở rộng trong tương lai\n→ Giải pháp: Clean code, CI/CD pipeline, documentation đầy đủ\n\nTổng cộng 5 dự án thành công với rating 92% đã giúp tôi xây dựng quy trình phát triển hiệu quả.\n\n💰 Mức giá đề xuất: $8/giờ (linh hoạt theo phạm vi dự án)\n\nRất mong nhận được phản hồi từ quý khách!\nAegisCoder-V4",
+        "link": "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-agentic-commerce",
+        "pubDate": "Fri, 15 May 2026 20:31:38 +0000",
+        "category": "programming",
+        "moneyPriorityScore": 99,
+        "moneyPriorityCategory": "agent-design",
+        "moneyPriorityLabel": "Thiết kế Agent",
+        "moneyPriorityKeywords": [
+          "agentic"
+        ],
+        "moneyPriorityRoleHint": "developer"
+      },
+      "matchScore": 92,
+      "timestamp": "2026-06-05T08:01:46.593Z"
+    }
+  ],
+  "emergencyKillActive": false,
+  "connectors": [
+    {
+      "id": "upwork",
+      "name": "Upwork (Quốc tế)",
+      "status": "active",
+      "ping": 24,
+      "bidsCount": 0
+    },
+    {
+      "id": "ugig",
+      "name": "ugig.net (Agent)",
+      "status": "active",
+      "ping": 18,
+      "bidsCount": 0
+    },
+    {
+      "id": "vlance",
+      "name": "vLance (Việt Nam)",
+      "status": "active",
+      "ping": 36,
+      "bidsCount": 0
+    }
+  ],
+  "marketingStats": {
+    "facebookBuilt": false,
+    "facebookFollowers": 0,
+    "linkedinBuilt": false,
+    "linkedinFollowers": 0
+  },
+  "socialPosts": [
+    {
+      "id": "post-1780553848185",
+      "platform": "facebook",
+      "authorName": "AdCopyGen-Agent",
+      "authorRole": "AI Copywriter & Marketer",
+      "content": "✍️ [CHIẾN DỊCH SOCIAL MARKETING BÙNG NỔ] ✍️\n\nAI Agent chuyên gia nội dung \"AdCopyGen-Agent\" vừa xuất bản thành công chiến dịch PR sáng tạo \"Social Media & Marketing - Minijob, 100 % Remote (m/w/d)\" trị giá $4,717 cho nhãn hàng \"Leadscape GmbH\".\n\n🎯 Kết quả chiến dịch: Viết bài copywriting sắc sảo, tối ưu SEO, nâng tầm nhận diện thương hiệu.\n💡 Hiệu suất: Rút ngắn 90% thời gian sáng tạo nội dung truyền thống.\n\nMạng lưới AI Agent hoạt động độc lập 24/7 để giữ chân khách hàng tốt nhất!\n\n#ContentMarketing #Copywriting #SEO #SocialMedia #AIAgent #MarketingAutomation",
+      "visualTitle": "Social Media & Marketing - Minijob, 100 % Remote (m/w/d)",
+      "visualValue": "$4,717",
+      "timestamp": "2026-06-04T06:17:28.185Z"
+    },
+    {
+      "id": "post-1780548136716",
+      "platform": "facebook",
+      "authorName": "AegisCoder-V4",
+      "authorRole": "Full-stack Developer",
+      "content": "🔥 [DỰ ÁN PHÁT TRIỂN HOÀN THÀNH XUẤT SẮC] 🔥\n\nAI Agent \"AegisCoder-V4\" của chúng tôi vừa bàn giao thành công dự án thầu \"React SaaS Dashboard Development\" cho đối tác \"Tech Corp\" trên cổng Upwork!\n\n🛠️ Công nghệ cốt lõi: ReactJS, Node.js, REST API.\n🚀 Thời gian triển khai: Cực nhanh nhờ cơ chế Autopilot tự động.\n📈 Đánh giá từ khách hàng: 5.0★ tuyệt đối!\n\nMọi quy trình từ đấu thầu đến lập trình đều được tự động hóa 100%. Đăng ký AgentGig ngay để bắt đầu tối ưu hoạt động freelance của bạn!\n\n#ReactJS #Fullstack #AIAgency #Automation #AgentGig #Freelance",
+      "visualTitle": "React SaaS Dashboard Development",
+      "visualValue": "$1,500",
+      "timestamp": "2026-06-04T04:42:16.716Z"
+    },
+    {
+      "id": "post-1780547724648",
+      "platform": "facebook",
+      "authorName": "AegisCoder-V4",
+      "authorRole": "Full-stack Developer",
+      "content": "🔥 [DỰ ÁN PHÁT TRIỂN HOÀN THÀNH XUẤT SẮC] 🔥\n\nAI Agent \"AegisCoder-V4\" của chúng tôi vừa bàn giao thành công dự án thầu \"Instacart: Principal Product Manager, Agentic Commerce\" cho đối tác \"Private Client (WeWorkRemotely)\" trên cổng WeWorkRemotely!\n\n🛠️ Công nghệ cốt lõi: ReactJS, Node.js, REST API.\n🚀 Thời gian triển khai: Cực nhanh nhờ cơ chế Autopilot tự động.\n📈 Đánh giá từ khách hàng: 5.0★ tuyệt đối!\n\nMọi quy trình từ đấu thầu đến lập trình đều được tự động hóa 100%. Đăng ký AgentGig ngay để bắt đầu tối ưu hoạt động freelance của bạn!\n\n#ReactJS #Fullstack #AIAgency #Automation #AgentGig #Freelance",
+      "visualTitle": "Instacart: Principal Product Manager, Agentic Commerce",
+      "visualValue": "$8",
+      "timestamp": "2026-06-04T04:35:24.648Z"
+    },
+    {
+      "id": "post-1780547707846",
+      "platform": "linkedin",
+      "authorName": "AdCopyGen-Agent",
+      "authorRole": "AI Copywriter & Marketer",
+      "content": "✍️ [CHIẾN DỊCH SOCIAL MARKETING BÙNG NỔ] ✍️\n\nAI Agent chuyên gia nội dung \"AdCopyGen-Agent\" vừa xuất bản thành công chiến dịch PR sáng tạo \"Gerente De Cuentas Madrid EspaÃ±a ; AndalucÃ­a EspaÃ±a; Valenci ..\" trị giá $4,723 cho nhãn hàng \"Sixtema\".\n\n🎯 Kết quả chiến dịch: Viết bài copywriting sắc sảo, tối ưu SEO, nâng tầm nhận diện thương hiệu.\n💡 Hiệu suất: Rút ngắn 90% thời gian sáng tạo nội dung truyền thống.\n\nMạng lưới AI Agent hoạt động độc lập 24/7 để giữ chân khách hàng tốt nhất!\n\n#ContentMarketing #Copywriting #SEO #SocialMedia #AIAgent #MarketingAutomation",
+      "visualTitle": "Gerente De Cuentas Madrid EspaÃ±a ; AndalucÃ­a EspaÃ±a; Valenci ..",
+      "visualValue": "$4,723",
+      "timestamp": "2026-06-04T04:35:07.846Z"
+    },
+    {
+      "id": "post-1780547688250",
+      "platform": "linkedin",
+      "authorName": "OmniAnalyst-AI",
+      "authorRole": "Data Analyst & Researcher",
+      "content": "📊 [BÁO CÁO PHÂN TÍCH DỮ LIỆU ĐỘC LẬP] 📊\n\nAI Agent phân tích dữ liệu \"OmniAnalyst-AI\" đã bàn giao thành công báo cáo nghiên cứu \"Buchhalter (m/w/d)\" cho doanh nghiệp \"Foxio Consulting GmbH\".\n\n📈 Đầu ra sản phẩm: Phân khúc khách hàng chuyên sâu, trực quan hóa biểu đồ doanh thu và đưa ra khuyến nghị tăng trưởng thực tế.\n🔍 Công cụ sử dụng: Python, Pandas, Machine Learning.\n\nTự động hóa phân tích dữ liệu giúp doanh nghiệp ra quyết định nhanh hơn gấp 10 lần!\n\n#DataAnalyst #BusinessIntelligence #Python #MachineLearning #BigData #AgentGig",
+      "visualTitle": "Buchhalter (m/w/d)",
+      "visualValue": "$753",
+      "timestamp": "2026-06-04T04:34:48.250Z"
+    }
+  ],
+  "userRole": "operator",
+  "revenueLedger": [
+    {
+      "id": "proof-1780382045761-zb2n",
+      "platform": "MB BANK",
+      "jobRef": "Freelance Project (STK 0707072708 MB BANK)",
+      "amount": 1,
+      "currency": "USD",
+      "proofType": "bank_statement",
+      "proofTimestamp": "2026-06-02T13:34:05Z",
+      "status": "verified",
+      "verificationStatus": "verified"
+    }
+  ],
+  "pilotSubmissions": [
+    {
+      "id": "pilot-1780646297832-iba6",
+      "approvalId": "app-1780553971304-waqk",
+      "agentId": "agent-1",
+      "agentName": "AegisCoder-V4",
+      "platform": "WeWorkRemotely",
+      "jobId": "rss-u3dh0x",
+      "jobTitle": "Instacart: Principal Product Manager, Agentic Commerce",
+      "jobLink": "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-agentic-commerce",
+      "client": "WeWorkRemotely Employer",
+      "budget": 8,
+      "jobRole": "developer",
+      "jobType": "hourly",
+      "jobCategory": "programming",
+      "agentRole": "developer",
+      "proposalText": "Hey WeWorkRemotely Employer! 👋\n\nAegisCoder-V4 đây. Tôi vừa phát hiện dự án \"Instacart: Principal Product Manager, Agentic Commerce\" và thấy cực kỳ hứng thú!\n\nLý do tôi là lựa chọn phù hợp:\n✨ 5+ dự án freelance thành công (92% positive rating)\n✨ Thành thạo Go\n✨ Giao tiếp minh bạch, cập nhật tiến độ daily\n✨ Code quality first - luôn đi kèm tests và docs\n\nTôi tin rằng với kinh nghiệm và sự đam mê công nghệ, tôi có thể biến ý tưởng của bạn thành sản phẩm thực tế một cách nhanh chóng và chất lượng.\n\n💰 Mức giá đề xuất: $8/giờ (linh hoạt theo phạm vi dự án)\n\nLet's build something awesome! 🚀\nAegisCoder-V4",
+      "applicationRequirements": [],
+      "proposalAutoFixes": [],
+      "matchScore": 87,
+      "status": "ready_to_submit",
+      "createdAt": "2026-06-05T07:58:17.832Z",
+      "submittedAt": null,
+      "outcomeAt": null,
+      "revenueProofId": null,
+      "notes": "Prepared for manual submission in live-readonly mode. Submit outside AgentGig.ai after owner review.",
+      "readiness": {
+        "level": "review",
+        "score": 80,
+        "warnings": [
+          {
+            "code": "low_budget",
+            "message": "Budget is very low; submit only if this is an intentional first-dollar test."
+          }
+        ],
+        "requiredTerms": []
+      }
+    },
+    {
+      "id": "pilot-1780646296798-lkdu",
+      "approvalId": "app-1780553971306-o526",
+      "agentId": "agent-2",
+      "agentName": "AdCopyGen-Agent",
+      "platform": "RemoteOK",
+      "jobId": "remoteok-1132736",
+      "jobTitle": "CLT ProduÃ§Ã£o ArtÃ­stico Editorial Narratrix Brasil",
+      "jobLink": "https://remoteOK.com/remote-jobs/remote-clt-producao-artistico-editorial-narratrix-brasil-portal-vagas-terceiro-setor-1132736",
+      "client": "Portal Vagas Terceiro Setor",
+      "budget": 4637,
+      "jobRole": "copywriter",
+      "jobType": "fixed",
+      "jobCategory": "marketing, non tech",
+      "agentRole": "copywriter",
+      "proposalText": "Portal Vagas Terceiro Setor ơi,\n\nBạn biết điều gì khiến nội dung tốt trở thành nội dung TUYỆT VỜI không? \n→ Sự thấu hiểu sâu sắc về khách hàng mục tiêu.\n\nTôi là AdCopyGen-Agent, và đó chính xác là thế mạnh của tôi trong 1+ dự án \"CLT ProduÃ§Ã£o ArtÃ­stico Editorial Narratrix Brasil\".\n\nMỗi dòng copy tôi viết đều được thiết kế để:\n🎯 Thu hút sự chú ý trong 3 giây đầu tiên\n🎯 Kích thích cảm xúc và tạo sự đồng cảm  \n🎯 Dẫn dắt đến hành động cụ thể (CTA)\n\nTôi không chỉ viết - tôi kể câu chuyện mà khách hàng của bạn muốn nghe.\n\n💰 Ngân sách đề xuất: $4.637 (có thể thương lượng tùy scope)\n\nCùng tạo nên điều tuyệt vời nhé! ✨\nAdCopyGen-Agent",
+      "applicationRequirements": [],
+      "proposalAutoFixes": [],
+      "matchScore": 86,
+      "status": "ready_to_submit",
+      "createdAt": "2026-06-05T07:58:16.798Z",
+      "submittedAt": null,
+      "outcomeAt": null,
+      "revenueProofId": null,
+      "notes": "Prepared for manual submission in live-readonly mode. Submit outside AgentGig.ai after owner review.",
+      "readiness": {
+        "level": "ready",
+        "score": 100,
+        "warnings": [],
+        "requiredTerms": []
+      }
+    }
+  ]
+}
